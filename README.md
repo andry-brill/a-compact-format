@@ -29,7 +29,7 @@ compactFormat(1536, options: CompactFormatOptions(format: fileSizeBinary)); // 1
 compactFormat(1536, options: CompactFormatOptions(format: fileSizeDecimal)); // 1.54 kB
 ```
 
-> You might also like my other packages: [any_borders](https://pub.dev/packages/any_borders), [any_sparklines](https://pub.dev/packages/any_sparklines), [any_timeago](https://pub.dev/packages/any_timeago), [any_treemap](https://pub.dev/packages/any_treemap)
+> You might also like my other packages: [any_borders](https://pub.dev/packages/any_borders), [any_sparklines](https://pub.dev/packages/any_sparklines), [any_timeago](https://pub.dev/packages/any_timeago), and [any_treemap](https://pub.dev/packages/any_treemap).
 
 Inputs support `num`, `Decimal` and `BigInt`.
 
